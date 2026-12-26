@@ -1,0 +1,1001 @@
+Package: lite-archive-keyring
+Version: 1.0.0-1
+Architecture: all
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 35
+Filename: pool/main/l/lite-archive-keyring/lite-archive-keyring_1.0.0-1_all.deb
+Size: 14494
+MD5sum: 9756154b7a1f9cdcafcfe43aaf85524e
+SHA1: e04810ed7514d6f5443d72e2b63fa51bc3b2d566
+SHA256: 71d8c6b0cf3f3a9f8557008104328f194ebdfb1a00fda27fed5056597a61995c
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Signing keys of the Lite package repositories
+
+Package: lite-background
+Version: 0.2.3-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 1911
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-background/lite-background_0.2.3-1_amd64.deb
+Size: 869256
+MD5sum: 672fef0fc22afb4d42acf08a7d5f6b9e
+SHA1: 65c87485acb644db77365134ebccdcfc97d526ab
+SHA256: 301d84ff9e5f61b197ace7bc30f6679982e007a90ecc5c73d0db384ba7ff99ec
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Gradient wallpapers drawn once on the CPU
+ Lite shell background: gradient wallpapers drawn once on the CPU.
+
+Package: lite-bar
+Version: 0.2.3-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 3913
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-bar/lite-bar_0.2.3-1_amd64.deb
+Size: 1891230
+MD5sum: e9f75e521fbc9ad579426a26334f1ce5
+SHA1: f3db5d87ade9ac7532a36068947f60a00c6eb92b
+SHA256: 107ed3ac2abdfec334366340cf7e7f9606c06b7fdd139760ea185fa5017e0bf9
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Launcher, window menu, clock and calendar, weather, workspaces
+ Lite shell top bar: launcher, window menu, clock and calendar, weather,
+ workspaces, status chips and power.
+
+Package: lite-browser
+Version: 0.5.1-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 13570
+Depends: libqt6core6t64, libqt6gui6, libqt6network6, libqt6quick6, libqt6webenginecore6, libqt6webenginecore6-bin, libqt6webenginewidgets6, libqt6widgets6, libstdc++6, qt6-wayland
+Filename: pool/main/l/lite-browser/lite-browser_0.5.1-1_amd64.deb
+Size: 6362136
+MD5sum: 8064ceb3df467d8f73ffda0f6219e972
+SHA1: d381457073270d4cdbe21806bcac82e547d89fcd
+SHA256: b267bc55db1ff350c8ed093e4421e7b4473acfa71872a4a345b6ad351327e592
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Web pages by Qt WebEngine with ad blocking, a news start page
+ Browse the web inside Shiny: an ad-blocking browser with a bookmark start
+ page, downloads, incognito tabs and news.
+
+Package: lite-calc
+Version: 0.2.1-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 12081
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: lite-scanprint
+Filename: pool/main/l/lite-calc/lite-calc_0.2.1-1_amd64.deb
+Size: 5564546
+MD5sum: ed7293655613275601fca040b2b724b2
+SHA1: d3f32a6be34343964d525d60244e72fdc70f88dc
+SHA256: 216f19e3abc03b335c0cb73040b9f02eea1a0c4d5248810b6d5dca8fc2faa857
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Opens and saves .xlsx, .ods and CSV
+ Spreadsheets with several sheets, formulas, formats and charts, edited in
+ the Calc window; opens and saves .xlsx, .ods and CSV files.
+
+Package: lite-calculator
+Version: 0.2.9-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 842
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-calculator/lite-calculator_0.2.9-1_amd64.deb
+Size: 350700
+MD5sum: 07906e3baee66bb860f1ff5513f15ef9
+SHA1: cbfa3788781452014fa6920ef11cca183970cc09
+SHA256: 596af61f91d68277c844890b1c19b339c306db503d4981de30c9e6416f83dfff
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Evaluate arithmetic and scientific expressions in the Calculator
+ Scientific calculator: evaluate arithmetic and scientific expressions in the
+ Calculator window.
+
+Package: lite-calendar
+Version: 0.3.4-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 7134
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-calendar/lite-calendar_0.3.4-1_amd64.deb
+Size: 3399480
+MD5sum: 1c6b1243c7b84ea188ad6f1327587bab
+SHA1: 21ce4817abc280dc40882a4a779ef7e230f3774d
+SHA256: 3ac2bc7469f3b1b55070b0e856b854dc059b6fda8ae861cf55bcdecaca3645e0
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Schedule, list and organize events in the Calendar window
+ Calendar: schedule, list and organize events in the Calendar window.
+
+Package: lite-capture
+Version: 0.3.5-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 8465
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, ffmpeg, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: libnotify-bin, xdg-utils
+Suggests: pulseaudio-utils, lite-browser, lite-voice
+Filename: pool/main/l/lite-capture/lite-capture_0.3.5-1_amd64.deb
+Size: 3796300
+MD5sum: 85f41560427565b0b89c3600890c1834
+SHA1: 4f914dd78fe028e622c1e814cd8401647a6faa9f
+SHA256: 36f128e7f2791983a9a0e8769b8cae668122ef649cb0f6259092080ecd9009ef
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Record the screen, a window or a region, with sound
+ Screen recording, live streaming and an AI video editor.
+
+Package: lite-chat
+Version: 0.2.4-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 4749
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, curl, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: xdg-utils, lite-voice
+Filename: pool/main/l/lite-chat/lite-chat_0.2.4-1_amd64.deb
+Size: 2124536
+MD5sum: 54e457080a3e07a120421788d4962e8b
+SHA1: 526697a8a4bba67ae3a9640fdfaa9e80e97dd80c
+SHA256: fa0e28200572d06da77f64ac1f8d7ade555c25baffc6bc4f0c2549dacdc37a4f
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Assistant on any OpenAI-compatible service that acts through the
+ Lite chat: an assistant on any OpenAI-compatible service that acts through
+ the Lite apps' MCP servers, docked on the left or in its own window.
+
+Package: lite-clipboard
+Version: 0.1.4-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 1575
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-clipboard/lite-clipboard_0.1.4-1_amd64.deb
+Size: 697916
+MD5sum: 0ac5b3b585fef4b75105ec216d485c1f
+SHA1: 59fc0612776b37f4b97ad780b650cb230f9a6423
+SHA256: 476644284060b1ba1ba25abaa37f38892af33825dc8caf24ef8aafad4b580c72
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: What was copied, text and pictures, to search, pin and copy again
+ Clipboard history: what was copied, text and pictures, to search, pin and
+ copy again; kept in memory, never a password manager's secrets.
+
+Package: lite-clock
+Version: 0.3.0-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 5576
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-clock/lite-clock_0.3.0-1_amd64.deb
+Size: 1975842
+MD5sum: 9a5de2814fd506b8fa59105ea854e6c1
+SHA1: 307d3e2a17cb966d625eb9d3ee30f06d6e3204d7
+SHA256: 215928cefed6d493ef5596ea10ae8d9fe1f280e8e2cceec3a7635b6f647e79f8
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Alarms, timers, stopwatch and world clock
+ Clock: alarms, timers, stopwatch and world clock.
+
+Package: lite-contacts
+Version: 0.2.9-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 8322
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: xdg-utils
+Filename: pool/main/l/lite-contacts/lite-contacts_0.2.9-1_amd64.deb
+Size: 3957242
+MD5sum: 619e7f24168ed7575750afb04d184dcf
+SHA1: 50c47e8eb747631e8c47d313b31fae9b8ae16dbe
+SHA256: dd772a0a76051e2912f815001ac27c33b24e7fd6879f7f9b12c1a8cc8fab0ef2
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Your address book
+ Contacts: your address book.
+
+Package: lite-desktop
+Version: 0.2.1-3
+Architecture: all
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 34
+Depends: lite-background, lite-bar, lite-calc, lite-calculator, lite-calendar, lite-capture, lite-chat, lite-clipboard, lite-clock, lite-contacts, lite-dock, lite-editor, lite-feeds, lite-files, lite-impress, lite-keyboard, lite-launcher, lite-lock, lite-login, lite-mail, lite-monitor, lite-music, lite-notes, lite-notifications, lite-overview, lite-pdf, lite-photos, lite-polkit-agent, lite-power, lite-quick, lite-reader, lite-recorder, lite-scanprint, lite-screenshot, lite-settings, lite-store, lite-studio, lite-sync, lite-tasks, lite-terminal, lite-theme, lite-traveler, lite-videos, lite-widgets, lite-word, lite-voice, lite-ui, lite-session, lite-icons, lite-archive-keyring
+Filename: pool/main/l/lite-desktop/lite-desktop_0.2.1-3_all.deb
+Size: 13630
+MD5sum: abf4c2c33b8336ec8cf3676bd954d91b
+SHA1: eabaf0e3ad74247d71daa5627a98b7909e5ba1fd
+SHA256: f1410953758f2b98173dfdd1f2100aed66e7e72dd43ad85d00587c86a0f25b7a
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Shell, the session and every Lite app
+ Lite desktop: the shell, the session and every Lite app.
+
+Package: lite-dock
+Version: 0.2.3-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 909
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-dock/lite-dock_0.2.3-1_amd64.deb
+Size: 400250
+MD5sum: cba33db5ed95c10731b752e8b08f402c
+SHA1: a12a00c208faa58b7334d23b1ad2b2f4487ccd3f
+SHA256: 4ec65ffd4de77bd5e8de33f21cd71de19f09c65d02db4fd10633e6b0827beaeb
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Pinned and running apps, with intellihide
+ Lite shell dock: pinned and running apps, with intellihide.
+
+Package: lite-editor
+Version: 0.2.4-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 5078
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: xdg-utils
+Filename: pool/main/l/lite-editor/lite-editor_0.2.4-1_amd64.deb
+Size: 2310742
+MD5sum: 2c0fd3b2763be0323dfd53801970e2df
+SHA1: d7e9c3ab6240a53d2228bcf05d5546bf19f60e2d
+SHA256: db90797c241463f26c3b2ac78c89d25bc4d690a80dbb86804d6c3c5e58b755f1
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Plain text and code
+ Editor: plain text and code.
+
+Package: lite-feeds
+Version: 0.2.7-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 8837
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: alsa-utils, xdg-utils
+Filename: pool/main/l/lite-feeds/lite-feeds_0.2.7-1_amd64.deb
+Size: 4252876
+MD5sum: 2558ab75163083717a5cfd845e713145
+SHA1: ff353158add5067b9ce61ae39a86b66440c8de19
+SHA256: 1277a7c67fb1e0a290680fef2f7881eef35995eda1a2d966f34d672097adfa97
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: News and podcasts
+ Feeds: news from RSS, Atom and JSON feeds and podcasts, with offline
+ episodes, folders and OPML.
+
+Package: lite-files
+Version: 0.3.6-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 15210
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: xdg-utils
+Suggests: poppler-utils, ffmpeg
+Filename: pool/main/l/lite-files/lite-files_0.3.6-1_amd64.deb
+Size: 6766542
+MD5sum: e903a5e041006662d4b4c384b99d4d61
+SHA1: dcdcc81156b1b46b479471753e3d2ffd5f2ac585
+SHA256: 66c49d6e6ee6e013cdfa7d082e84938756317b77139946aaf78c2a4d548466bc
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Browse, preview and manage your home folders
+ File browser: browse, preview and manage your home folders.
+
+Package: lite-happywalk
+Version: 0.1.1-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 65609
+Depends: ca-certificates, fonts-dejavu-core, fonts-roboto-unhinted, libc6, libegl1, libgcc-s1, libvulkan1, libwayland-client0, libxkbcommon0, lite-icons, mesa-vulkan-drivers
+Filename: pool/main/l/lite-happywalk/lite-happywalk_0.1.1-1_amd64.deb
+Size: 22981460
+MD5sum: d2d1043fddc96a8115d148e309263df7
+SHA1: c5080a5b29e8ba185bf0de27b88c8b3ecfc62fcb
+SHA256: e58b5545bcb2f4b1b1d03abc15019cfb52ca861dd61ce945b7bf7e856c927e55
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Happy Walk: a detective story in a voxel city, its suspects played by your AI
+
+Package: lite-icons
+Version: 0.1.2-1
+Architecture: all
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 1164
+Filename: pool/main/l/lite-icons/lite-icons_0.1.2-1_all.deb
+Size: 235336
+MD5sum: 2a396b5ed237e71a48baa8315aa07d2b
+SHA1: eaf121c4b0285a12ecc8c5ac889878983bea1d78
+SHA256: e3370940f328acbef38818fcf235b808ed7decc7450d4deb0770132acca1c517
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Lite icon library: the base catalog and the icon sets every Lite app draws from
+
+Package: lite-impress
+Version: 0.2.2-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 8466
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: lite-scanprint
+Filename: pool/main/l/lite-impress/lite-impress_0.2.2-1_amd64.deb
+Size: 3816034
+MD5sum: 80c55c5a3703fd35c3bff099844ce197
+SHA1: 3fd3392ec6f0d339a097d4cf39a87354fc5dc8e3
+SHA256: f2e904057c265083041792a3d2d6a34947bc599cae4b68e3d70a7569e2f3dc91
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Opens and saves .odp and .pptx, presents full screen, exports PDF
+ Presentation builder: decks stored as slides and exported as open .odp
+ files.
+
+Package: lite-keyboard
+Version: 0.2.2-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 4020
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, ca-certificates, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-keyboard/lite-keyboard_0.2.2-1_amd64.deb
+Size: 1917350
+MD5sum: a7216cb6df2f67019a38f35e1aaf2ae2
+SHA1: d0e0de7e79189847c736bed7e4b2aa5d5a83707d
+SHA256: d22bb43df5ba706a368c2aa1babf22c1c94bb2efe3daa1be82fed30ea84b17cc
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: 27 layouts, accents, word suggestions, types into any program
+ On-screen keyboard that types into any text field: 27 layouts, word
+ suggestions in 26 languages, downloadable dictionaries and a long press for
+ accents.
+
+Package: lite-launcher
+Version: 0.2.2-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 825
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-launcher/lite-launcher_0.2.2-1_amd64.deb
+Size: 363420
+MD5sum: cbd26c9729c593bded13434d10f86bed
+SHA1: 6e3d08cb5b381d867923ade47faeaafc97ac668d
+SHA256: b1f10909f8b1ace442abef6d583a5199018e7f69abfb41a5b2290bde8f198751
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Search field and icon grid
+ Lite shell app launcher: search field and icon grid.
+
+Package: lite-lock
+Version: 0.1.5-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 856
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, libpam-modules-bin, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-lock/lite-lock_0.1.5-1_amd64.deb
+Size: 379082
+MD5sum: b41f2c05c3e88ac78370aeb39cee6962
+SHA1: f090f7eb11167b561d7416582bd5d71a3cc9bf29
+SHA256: 93c6562d4d1350b89214f9578eb28ccc282757ddaec8bc93d0f64fa4d6523531
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Time over the blurred wallpaper and the password, on every screen
+ Lock screen: the time over the blurred wallpaper and the password, on every
+ screen; locks when idle and before sleep, and turns the screens off.
+
+Package: lite-login
+Version: 0.1.2-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 676
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-login/lite-login_0.1.2-1_amd64.deb
+Size: 297334
+MD5sum: 96e409ea010ca082c66ebdfd6ac97e27
+SHA1: ac818fde904492026ceb6687e8b3f8424f45536e
+SHA256: 2712a54cf322036cd93996b46a67b86a81c49f184de6f52ed6f64d0f76cc127e
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: User, password, session, restart and shut down
+ Login screen: user, password, session, restart and shut down, with the look
+ of the lock screen (for greetd).
+
+Package: lite-mail
+Version: 0.3.3-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 11214
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, ca-certificates, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: xdg-utils, lite-contacts
+Filename: pool/main/l/lite-mail/lite-mail_0.3.3-1_amd64.deb
+Size: 5163768
+MD5sum: 6dfcc3522005cb8f56dac4e05f670072
+SHA1: a979d655eb867704d8ffc61d1e9d7f0349918fa5
+SHA256: 6456cf26addde3a826f79ba15e5bba1fc2c3eb815f47dbbd732e6e057d42576f
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: IMAP inbox and SMTP compose, backed by io-email
+ Mail client: read your inbox and send email from your own accounts
+ (IMAP/SMTP).
+
+Package: lite-monitor
+Version: 0.2.6-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 1617
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-monitor/lite-monitor_0.2.6-1_amd64.deb
+Size: 658112
+MD5sum: 0538968fcac8e004f0c22cdcded5b86b
+SHA1: acfe7234f91504f0524a8397e169b8d9bfa94645
+SHA256: 7d70695a2135e0cddf5f464648861534dcfabffcc38fa4bcefb99d8902220b20
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: CPU, memory, GPU and processes
+ Monitor: CPU, memory, GPU and processes.
+
+Package: lite-music
+Version: 0.3.3-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 12122
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: alsa-utils, xdg-utils
+Filename: pool/main/l/lite-music/lite-music_0.3.3-1_amd64.deb
+Size: 5434504
+MD5sum: 8689eb8192d2c68aa6d8a9a7bc72bbb2
+SHA1: 5e47780075b1396e80ee721700ff584047b86936
+SHA256: aac9b82c6657eb7875744135ca3ca38736e12ea372430ecb7af5afd277da1163
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Your own music library and internet radio in one player
+ Music: your own music library and internet radio in one player.
+
+Package: lite-notes
+Version: 0.2.7-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 4236
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: xdg-utils
+Filename: pool/main/l/lite-notes/lite-notes_0.2.7-1_amd64.deb
+Size: 1980978
+MD5sum: c659c7f89f66bd6ab521f5b86afdd6c1
+SHA1: d2fbf6fec68346e9cea28c4ae006379aaac5feee
+SHA256: 3e203085b9a89ebf14699fdc6327d5a080c802f1ebe44f7cc56e241fe4e338e7
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Markdown notes with checklists, tags, pictures and full-text search
+ Notes: markdown notes with checklists, tags, pictures and full-text search.
+
+Package: lite-notifications
+Version: 0.1.9-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 929
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, dbus, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-notifications/lite-notifications_0.1.9-1_amd64.deb
+Size: 422378
+MD5sum: 91cd27b3d0b0230b85282b25dddbbb70
+SHA1: d9eaeccabf87d20719b03bae134b6404ab04ac79
+SHA256: 446382c774d7835a722eefb630aabaf9321b7094f642f1c925cc1d06d24b6307
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Banners at the top right, the notification center under the bar's bell
+ Lite shell notifications: banners at the top right, the notification center
+ under the bar's bell, Do not disturb, org.freedesktop.Notifications for
+ every app, and the background checks that notify (updates, birthdays).
+
+Package: lite-oorbit
+Version: 0.8.1-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 81484
+Depends: ca-certificates, fonts-dejavu-core, fonts-roboto-unhinted, libasound2t64, libc6, libegl1, libfontconfig1, libgcc-s1, libgl1, libgl1-mesa-dri, libwayland-client0, libwayland-cursor0, libwayland-egl1, libxkbcommon0, lite-icons
+Filename: pool/main/l/lite-oorbit/lite-oorbit_0.8.1-1_amd64.deb
+Size: 34204986
+MD5sum: 9cc5ba12fc7aea6ce2ca8eb5e768922d
+SHA1: 7a152729e0a83812535de2215cc1176d7c3f4557
+SHA256: ee99897ecefc3c2a08d72d63fae0c230e93dfc62a4d25049cd1b70d8ff2021e9
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Oorbit: a tiny planet whose society grows from the stone age to space, in real time
+
+Package: lite-overview
+Version: 0.1.4-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 1036
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-overview/lite-overview_0.1.4-1_amd64.deb
+Size: 456650
+MD5sum: 5d00ae4ae46314ef0e523fe749a30f83
+SHA1: a3b678f09199e479ec650d272a0800a5123e3370
+SHA256: dbb532b784e52892720c16478ade121a178eb497d368ad9f57bf75fd60f9ce16
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Windows of every workspace at a glance, to search, open
+ Workspace overview: the windows of every workspace at a glance, to search,
+ open, close and drag from one workspace to another.
+
+Package: lite-pdf
+Version: 0.5.3-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 11631
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: xdg-utils, lite-scanprint
+Filename: pool/main/l/lite-pdf/lite-pdf_0.5.3-1_amd64.deb
+Size: 5310134
+MD5sum: 92720b76ae7cdcfe8412dc3969917bf7
+SHA1: 7247084c00802e3c4344831f14cec247ce45dbed
+SHA256: 0ca15450efbe23fd09805afa00034030fe752afdd3d5edd18ff663969b3c0865
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Read any PDF, comment
+ PDF viewer: read any PDF, comment (highlight, notes, text, drawing, shapes,
+ links), header and footer, watermark, organise pages, undo every change.
+
+Package: lite-photos
+Version: 0.3.5-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 7040
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: xdg-utils
+Suggests: ffmpeg
+Filename: pool/main/l/lite-photos/lite-photos_0.3.5-1_amd64.deb
+Size: 3205892
+MD5sum: 7e483bd9dd61b38cc5aa500a447197a0
+SHA1: 9a12f141eac8afee5bd9b3752876e1315261ae83
+SHA256: 081e7a24e95a99cacb922b49d51696e1197e8ba777be94a7153ceab15ee43dd4
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Your photo and video library by date, place and album
+ Photos: your photo and video library with timeline, places, albums and a
+ viewer. Includes a photo editor.
+
+Package: lite-polkit-agent
+Version: 0.2.1-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 799
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: polkitd
+Filename: pool/main/l/lite-polkit-agent/lite-polkit-agent_0.2.1-1_amd64.deb
+Size: 354146
+MD5sum: 88195a9e51535fd5e4c2ace32080a619
+SHA1: f21065d73fad8b3a4422fcbaf39e03195e6664ed
+SHA256: 023f14dc9af423466e536c31f87a5288bffe900330c2bf9d3d0ab16cce70ebb2
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Session's polkit authentication agent
+ Password prompts: the session's polkit authentication agent, asking for the
+ password when an app needs administrator rights.
+
+Package: lite-power
+Version: 0.2.2-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 644
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, lite-lock, lite-session, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-power/lite-power_0.2.2-1_amd64.deb
+Size: 283218
+MD5sum: 5303c1287c4435cb3971ecbfac2c024d
+SHA1: f576ee0f7344e22468c24f31f289e6f294f018f1
+SHA256: 7f0ac45306c2cc76cda15ad112a0ef715d8d359acdc46a6b8d37f845b196e39c
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Lock, suspend, log out, restart, shut down
+ Lite shell power menu: lock, suspend, log out, restart, shut down.
+
+Package: lite-quick
+Version: 0.2.2-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 1780
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, lite-ui, lite-ui-abi-39e8882d7eac
+Suggests: lite-calendar
+Filename: pool/main/l/lite-quick/lite-quick_0.2.2-1_amd64.deb
+Size: 786506
+MD5sum: cbf42fce2e63111de8d462fad26f1403
+SHA1: 35318f417fdc1a39021af2e127cf475c018e6528
+SHA256: 05a3fc3a71a9aa25b779a9d9ad3463ca900cb76c213af6b01c5f77519cc6e661
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Calendar, weather, Wi-Fi, Bluetooth, sound and battery
+ Lite shell status menus: calendar, weather, Wi-Fi, Bluetooth, sound and
+ battery.
+
+Package: lite-reader
+Version: 0.2.8-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 14227
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: xdg-utils
+Filename: pool/main/l/lite-reader/lite-reader_0.2.8-1_amd64.deb
+Size: 6608000
+MD5sum: ccb23afe4356e294eb66b857d3562690
+SHA1: fd95088abaaaeb45d262c13c68c3d5719ffeea2f
+SHA256: 054a736c341f2f627f4bcb6f5c48a6264053777d1dd8de8ad2cca416ce9afb4c
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: EPUB e-books, plain text, markdown and comics
+ Reader: EPUB e-books, plain text, markdown and comics, with highlights and
+ notes.
+
+Package: lite-recorder
+Version: 0.2.0-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 7182
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: ffmpeg
+Filename: pool/main/l/lite-recorder/lite-recorder_0.2.0-1_amd64.deb
+Size: 3257976
+MD5sum: 25d8567e4556147abfce7635a17961cc
+SHA1: bd99a4c5503b6f4ce48c86fd0684c57a1967c6ae
+SHA256: 7a5732b8e1c0dcc952c65e45d9283f4d77f075e8ba203427f1f8768c83c455e8
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Voice memos with waveform, trimming, export and searchable transcripts
+ Recorder: voice memos with waveform, trimming, export and searchable
+ transcripts.
+
+Package: lite-scanprint
+Version: 0.2.8-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 13179
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: libnotify-bin, xdg-utils
+Filename: pool/main/l/lite-scanprint/lite-scanprint_0.2.8-1_amd64.deb
+Size: 6026380
+MD5sum: 24e695984fbd891ce0464c380a5f46ab
+SHA1: 8e58d4e642943ada4f40dff09cf25503d9e630b3
+SHA256: 13b39957d2ff40d00aeb32b01c5bc6ffa2714c6a054bca4c2b9dab121f1d1858
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Printers, print queue and scanning
+ Scan & Print: printers, print queue and scanning.
+
+Package: lite-screenshot
+Version: 0.2.1-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 4847
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: wl-clipboard, libnotify-bin, xdg-utils
+Filename: pool/main/l/lite-screenshot/lite-screenshot_0.2.1-1_amd64.deb
+Size: 2302460
+MD5sum: 1e4d82ba299f09e2db35df702046b050
+SHA1: edb41b1c0a82826e242fc40f0f2c32b686f4b88d
+SHA256: 53cc733e5ef0c9037a67dc4b9e0409f6795ebcf93af37743bf8374974ad2fda5
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Capture and annotate the screen
+ Screenshot: capture and annotate the screen.
+
+Package: lite-session
+Version: 0.2.2-1
+Architecture: all
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 892
+Depends: sway, dbus
+Recommends: lite-lock, foot, polkitd, lite-swayfx, fonts-noto-color-emoji
+Suggests: greetd, gtkgreet, swaylock, fonts-noto-cjk, lite-login
+Filename: pool/main/l/lite-session/lite-session_0.2.2-1_all.deb
+Size: 145414
+MD5sum: 7e6ca8e32e68c3fb4ca0bc3bc986e1bf
+SHA1: fb1fbab1e3926666346949b3cd33c0da62c428b2
+SHA256: 95f95f31b3c8d39fab449c3c9b002d2d986401b24cdec299b59b2d88a671f2da
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Sway config, session start, login screen and system rules
+ Lite session: sway config, session start, login screen and system rules.
+
+Package: lite-settings
+Version: 0.2.4-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 8167
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, curl, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: lite-sync
+Filename: pool/main/l/lite-settings/lite-settings_0.2.4-1_amd64.deb
+Size: 3623026
+MD5sum: 9e4bd4066bd1194c4c4040ce92997862
+SHA1: 048ae86bdcc3f86eba2e8def523cb915dfbf2862
+SHA256: 9413b5bad9863dac791d2905acf800e472eee6512d5f8bb9766a628fa0df77d0
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Appearance, desktop, display, sound, network and Tailscale
+ Lite Settings: appearance, desktop, display, sound, network and Tailscale,
+ the assistant's providers and models, voice, language, updates and about.
+
+Package: lite-store
+Version: 0.2.2-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 6050
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: packagekit, polkitd, appstream, lite-polkit-agent
+Filename: pool/main/l/lite-store/lite-store_0.2.2-1_amd64.deb
+Size: 2830924
+MD5sum: 9593e2b0549f92ac962257819122dac5
+SHA1: 9e548a25c9c4a3b4969d919de8f79c8e903b6d6e
+SHA256: c53a6f4e947ac4cf2efb7ca46552fabf5ea148a60341ca2a5a6271e77f62bcd6
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Find, install
+ Store: find, install, update and remove apps from the distribution's
+ packages and Lite's own repository.
+
+Package: lite-studio
+Version: 0.3.0-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 15308
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, libc6, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: alsa-utils, ffmpeg
+Filename: pool/main/l/lite-studio/lite-studio_0.3.0-1_amd64.deb
+Size: 6839238
+MD5sum: ff65b1e21be0395f328389a5df1d2986
+SHA1: 7ebbcc11cbd1f272ba3f86684c7bd970536cdb50
+SHA256: baeeeb83edb69cc81a657c52a03800626a7b0eaf67b4c365974d99931cbc4ccf
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: DAW-grade step sequencer, polysynth
+ Music studio: a DAW-grade step sequencer, polysynth, drum machine and WaveMe
+ modular patches that renders arrangements to audio in the Studio window.
+
+Package: lite-swayfx
+Version: 0.5.3-3
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 1838
+Depends: libcairo2, libdisplay-info2, libdrm2, libegl1, libevdev2, libgbm1, libgles2, libglib2.0-0t64, libinput10, libjson-c5, libpango-1.0-0, libpangocairo-1.0-0, libpcre2-8-0, libpixman-1-0, libseat1, libudev1, libwayland-client0, libwayland-cursor0, libwayland-server0, libxkbcommon0
+Filename: pool/main/l/lite-swayfx/lite-swayfx_0.5.3-3_amd64.deb
+Size: 765174
+MD5sum: 7b6000c97ba784aad7f73e6275fb6de7
+SHA1: b095f22e97b441b18581f7ee501f15a4e47bd0de
+SHA256: e8f12a54687048e5e368aff2777895d339e21a9bcdd555f1348b1db3bf9cae0e
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: SwayFX for Lite: sway with background blur, used by the Lite session on machines with a GPU
+
+Package: lite-sync
+Version: 0.2.0-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 12054
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons
+Filename: pool/main/l/lite-sync/lite-sync_0.2.0-1_amd64.deb
+Size: 5858924
+MD5sum: a13d95a58a5e8c3bf3a531ae62e6db7f
+SHA1: 7df763334f4d1b57f0fe7294c18e8674c6852cec
+SHA256: 3b3e597c394afc28b972bd0f4a289d78eab1031ce9e97f7a6442076883f2fa57
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Sync: settings, themes, AI services and the browser between your own computers, encrypted end to end, without an account
+
+Package: lite-sync-server
+Version: 0.1.0-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 8124
+Filename: pool/main/l/lite-sync-server/lite-sync-server_0.1.0-1_amd64.deb
+Size: 3932082
+MD5sum: 861fc209aad8481a8f8c9791456c9693
+SHA1: a64f6fd3cbdc9358e25be5985999fdabe7e6cae5
+SHA256: f7165af4f751a263516da49da1f1383021282fa2f1b4454851b40b41f2139c4a
+Section: net
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Sync server: keeps the sealed documents of your computers for the ones that are off, and cannot read them. For any machine that is always on, without a desktop
+
+Package: lite-tasks
+Version: 0.3.0-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 3692
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-tasks/lite-tasks_0.3.0-1_amd64.deb
+Size: 1776228
+MD5sum: 88498aa23ab1736f4b260138d2254028
+SHA1: 02b2689fd1a0e9767d05cc169e9f6aa8aefcd878
+SHA256: 6d2a57abdeb7887b08b441041ad02bd94871292216ff3b76ce64085df3d63f87
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: To-dos with due dates and reminders
+ Tasks: to-dos with due dates and reminders.
+
+Package: lite-terminal
+Version: 0.2.3-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 1663
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: xdg-utils
+Filename: pool/main/l/lite-terminal/lite-terminal_0.2.3-1_amd64.deb
+Size: 686754
+MD5sum: 69239b290e4c957f4ac176e4e9b66f60
+SHA1: 86f4c7a7212c7e428e2607dbca871f4555e0e379
+SHA256: 29d14ced7b163e2a7ed01e7a1215c338a894d953bd662709d43cd40f2eb5b407
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Tabs, splits, scrollback search and shell integration over a PTY
+ A real Linux terminal in its own window. Type shell commands directly.
+
+Package: lite-theme
+Version: 0.2.2-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 879
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-theme/lite-theme_0.2.2-1_amd64.deb
+Size: 318858
+MD5sum: bbb45e04c895450745f89cf43d2c4bd8
+SHA1: ecd5bd00deaf32f81afe4e3a4de603c633baa382
+SHA256: 2069839301b20c7303db715f4321baab77e1f0628faab215b9e595d006174225
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Pick a theme, change any color, size or switch of it
+ Lite theme editor: pick a theme, change any color, size or switch of it,
+ save it as a new theme.
+
+Package: lite-traveler
+Version: 0.3.0-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 7210
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, ca-certificates, lite-ui, lite-ui-abi-39e8882d7eac
+Suggests: lite-voice
+Filename: pool/main/l/lite-traveler/lite-traveler_0.3.0-1_amd64.deb
+Size: 3446666
+MD5sum: 516b2ed490b7bed1faecfe87e29dc36e
+SHA1: f66b7003753e7a51cd9e0f6f3e58c883d6bd0123
+SHA256: af5fb999b9431cf9ac20249f5deb105cf427713e0376d9609e64116fe7dd2f9b
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Maps, directions and turn-by-turn navigation
+ Maps, directions and turn-by-turn navigation, trip tracking and travel tools
+ for the assistant.
+
+Package: lite-ui
+Version: 0.1.1-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 21324
+Provides: lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-ui/lite-ui_0.1.1-1_amd64.deb
+Size: 9018010
+MD5sum: e52841e2f51f96dfac4cab3d0735eeeb
+SHA1: 7ecc6fe939ebc363658a0ec3125716b80f1db62e
+SHA256: cf257e590a69036d34ee49b15cb0308cce51fb97a983f3e1dd5e6ef695a9f55a
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Canvas, text, icons, widgets
+ Small CPU-drawn UI toolkit for Wayland clients: canvas, text, icons,
+ widgets, animations and damage-tracked wl_shm surfaces.
+
+Package: lite-videos
+Version: 0.2.4-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 9463
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, curl, ffmpeg, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: alsa-utils, xdg-utils
+Filename: pool/main/l/lite-videos/lite-videos_0.2.4-1_amd64.deb
+Size: 4487548
+MD5sum: 6e2b0695d2bb01a417a703c467db2989
+SHA1: 21ce039d517dc0bac26c8cf60771c58ff1eef653
+SHA256: cc0e062aee79aab2006e807dd1bdc41cbfad7768e251f78f956885f325ad2a1c
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Your own videos, free and legal streaming and YouTube in one player
+ Videos: your own videos and free, legal streaming in one player.
+
+Package: lite-voice
+Version: 0.1.7-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 34723
+Recommends: alsa-utils
+Filename: pool/main/l/lite-voice/lite-voice_0.1.7-1_amd64.deb
+Size: 14779246
+MD5sum: fc588d10c8dd6e588576e6bd8bf7f9be
+SHA1: e34239ec0bf19ce98d741e990ebc0721900b2907
+SHA256: 4dda391f1a04c9a8dd190bfd09429aec2242de1aa4cb7b4733b46c66530b0428
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Lite's voice: speech to text (Vosk offline, OpenAI-compatible remote) and text to speech (eSpeak NG and Piper offline, OpenAI-compatible remote), chosen by the machine's tier; a daemon the dock and the chat talk to
+
+Package: lite-widgets
+Version: 0.2.2-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 738
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, sway, lite-ui, lite-ui-abi-39e8882d7eac
+Filename: pool/main/l/lite-widgets/lite-widgets_0.2.2-1_amd64.deb
+Size: 319468
+MD5sum: 918cb2dccd3ad8b1c9e8aa1b926bf521
+SHA1: 776bcd14637f4b47b149d20212ba4559ac4d9a41
+SHA256: 389599ff9af1d7667bb31dd199e73b06c4dda3a5e17306eee65d364ba8e00731
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Place, move, resize and remove the widgets apps offer
+ Lite desktop widget manager: place, move, resize and remove the widgets apps
+ offer.
+
+Package: lite-word
+Version: 0.2.5-1
+Architecture: amd64
+Maintainer: Lite <askscience@users.noreply.github.com>
+Installed-Size: 35237
+Depends: fonts-roboto-unhinted, fonts-dejavu-core, lite-icons, lite-ui, lite-ui-abi-39e8882d7eac
+Recommends: xdg-utils, lite-scanprint
+Filename: pool/main/l/lite-word/lite-word_0.2.5-1_amd64.deb
+Size: 16384538
+MD5sum: 7468600548aae5b166ddb1c98104600c
+SHA1: a915d62b5091e918e05d3746268a38a132827c07
+SHA256: a5311cb0840a5359fe538dc824ca7c2b022099c87e54031272ed557d5a64f0a6
+Section: x11
+Priority: optional
+Homepage: https://askscience.github.io/lite-packages/
+Description: Opens and saves .odt and Word (.docx) documents, exports PDF
+ Word processor: open .odt documents with Word and PDF export.
+

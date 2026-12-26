@@ -1,0 +1,33 @@
+Architectures: amd64
+Codename: lite
+Components: main
+Date: Sat, 26 Dec 2026 17:52:03 +0000
+Description: Lite desktop packages
+Label: Lite
+Origin: Lite
+Suite: lite
+MD5Sum:
+ 53ec71ad6bd0495c26b964dec625b6a7            41403 main/binary-amd64/Packages
+ 67dfcf0565b48a74ae8c038d028226bc            11349 main/binary-amd64/Packages.gz
+ 59cdad4489d744f40b6d740d0e93299e            10456 main/binary-amd64/Packages.xz
+ 7d114a1650d9bc38557db8a963347a9e           239524 main/dep11/Components-amd64.yml
+ f38af3e95dc308cb193256a95bc23565            67767 main/dep11/Components-amd64.yml.gz
+SHA1:
+ d880b70c058c6b3b618278765f7f4201b3f3b2a2            41403 main/binary-amd64/Packages
+ aa84577ddb0905fb35459ae11157aaeb5ffad12b            11349 main/binary-amd64/Packages.gz
+ c5b2fcf44aa5b5d6668a614f5e9f5fd2c3c7f6db            10456 main/binary-amd64/Packages.xz
+ c8bcb4ef22f7faaaea0af3604015dd3f5346a5c4           239524 main/dep11/Components-amd64.yml
+ d7a9a0faa37454c0645136933f5fa3d378f1644e            67767 main/dep11/Components-amd64.yml.gz
+SHA256:
+ ab93010713318cd0f1492955b6d23fcdd589b0be7698575eaa1eff0eb6e9714b            41403 main/binary-amd64/Packages
+ 95add63d1c3b6eff941bd6ddc96c742ea1b8dbe4ddd97b03d40f9817c554ab9d            11349 main/binary-amd64/Packages.gz
+ 859ee24a29096b49a31fd5f47d4ee72168f61ca8f0928a4049800e98802a8bbb            10456 main/binary-amd64/Packages.xz
+ 3902debf98bf4b446595bd3bc47c3932701efaf7194683add1aac546600f1948           239524 main/dep11/Components-amd64.yml
+ 78a8829323f9a5b3ad9bc206b0683161aa176e373c405c2bf2d6d9fd901f2c5d            67767 main/dep11/Components-amd64.yml.gz
+SHA512:
+ d1a75fb135188eb67c45cedd3ab4ff1b6af301b6a91728fdfb739e0e113cae6c74981a48af9542c733913c36a5e3eca767e65c2a29db401f5e18b2a19d8d467f            41403 main/binary-amd64/Packages
+ 2417f9ec2a8e0a0364af7cbe6e3cb67709c16f7dec968acd157c83b39af5400041649eadc02371e091c39fa83779aa26f0c4f937c8f659cc4a5efde5f8c2ba83            11349 main/binary-amd64/Packages.gz
+ ab0495bac195e76f9f5d29faa65b5e1eae89187868aea18976e5e1cf620d1bc7a875f70b1bc24fe15caacb4d9cf4c2e3aadbd1d532277a44b5f3150e7d0f581e            10456 main/binary-amd64/Packages.xz
+ ac7b0669fe65fc8d510c902bde73b0ba9e533b29058b2ba7f2448fb89ccfec10a5ab68d7b4f5053a6c961e6d443e86ba9ce0ea25cb94aadf216bc470f032afaa           239524 main/dep11/Components-amd64.yml
+ 22fd937cf9adc67fc6519078b7410ade0f18e2c4f47e34f981e090c0ef472b48dd5d86d26575bd301f460ac0b9ead1f7a8bc9a410dba2d19dee911ba9a284bc2            67767 main/dep11/Components-amd64.yml.gz
+Acquire-By-Hash: yes
