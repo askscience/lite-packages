@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64
+Codename: lite
+Components: main
+Date: Fri, 01 Jan 2027 14:29:58 +0000
+Description: Lite desktop packages
+Label: Lite
+Origin: Lite
+Suite: lite
+MD5Sum:
+ 418479732c82f25c5bf000776bed35f1            47462 main/binary-amd64/Packages
+ 0cef58a37d21beab26c664e7c5f3cd79            12959 main/binary-amd64/Packages.gz
+ 4e845b8551bc7882ba2681cb2d23fb1a            11892 main/binary-amd64/Packages.xz
+ 04a534f15c808901987d42c18b31fa3e           279211 main/dep11/Components-amd64.yml
+ 74ec2223330e0a6b9e5e16944e7a2807            73130 main/dep11/Components-amd64.yml.gz
+SHA1:
+ 27d306061695017ee8f6e99eaadc83a6e8397f56            47462 main/binary-amd64/Packages
+ aa3564b2276d4408ca47c0a8f49ba215b9c628eb            12959 main/binary-amd64/Packages.gz
+ bed888dc29c3354d626e7fed683cf0de4b4bd9a4            11892 main/binary-amd64/Packages.xz
+ ac39cb3959b83f4c3825a40dcb6a63aea94830f7           279211 main/dep11/Components-amd64.yml
+ f46f929fe93e2e4c152ff8c6d0f63c13d1fa3cf3            73130 main/dep11/Components-amd64.yml.gz
+SHA256:
+ 2d68383c3f2b452dc45fa4909721e38f31e59e73e232ba9f8a9884560281e695            47462 main/binary-amd64/Packages
+ cf1714acbf6c0e07e8a00630af7cf481cb9c4c44de8835b1aaea8440a0e31233            12959 main/binary-amd64/Packages.gz
+ aab5fff18a55d4e4e0c3995fc4ae5336d0e83fe61091c9c3730ffc511f62421c            11892 main/binary-amd64/Packages.xz
+ 3da9b6294941608d3445e811fe487d5990496804bf85780d95299c92cf9ae2c6           279211 main/dep11/Components-amd64.yml
+ 10d80d798b578cfe0b83c1e8a84ffa55d345a431322301bd991b22a3472693b3            73130 main/dep11/Components-amd64.yml.gz
+SHA512:
+ c91aeb107bb018c6e428e85de266c89991fa782f1b6aef4d723fee79bd97ad4831ac86c3f59af748ba2c8fe660e57038b407312fdda63b29ab800943d23ae16e            47462 main/binary-amd64/Packages
+ 8ce05a8d89e1a9d7dcdda46dba405ba2a05d2167b4752d637523aa4abfea764855f2d650f67f451a5833341144bc261d43f9b579e15bbb00cd32aa746d7ca3b0            12959 main/binary-amd64/Packages.gz
+ d01193d9afd202e3adf357bd04df7cd93aef8910769a061c719137a59afbcb5b02ae1a67f8c61be73e18e77f1d433498b181e25c1d10b4d535419bfda4a85c86            11892 main/binary-amd64/Packages.xz
+ 4630dbf31c438b65aa5dc65e375f2a0263296a0c530eeff17813e2d96717f3e049309b7cc70deba2466f4a411c12497512322454ae20d4fd2c79c4b395f6eeaa           279211 main/dep11/Components-amd64.yml
+ ce2969cce2ba4301345062395ed5cc6c1428eb6a6497d6fbef8ac2ddf01adb7deb9831b806302107162144f1fc2fc20e2bbef714c043ff4d65bc00911d340837            73130 main/dep11/Components-amd64.yml.gz
+Acquire-By-Hash: yes
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEES5ZWyi0jfrbJEnGPXrBuNrbZpDQFAms3uGYACgkQXrBuNrbZ
+pDRe2hAAiedkYhwq4q3B7lc5Tk1c6b/lQ9SHX7cOWQrRlfzhyYiJ/7G3ucXtvi+1
+wHz+p+xl1OQLLyM/y5+/eHhFhmhi8nsUc2dVwMNwy9q8ShmC+GTaULeqH97zKNAM
+mm17vfkBAvHs/ug5BkUp2NMZ9J4hhKdyYmphZlxnOZbvu+YH7IkJ56aPk6jpojlW
+43NqpkkpStAw8Suln/eiVKBNXN4+UZuuLw6f20MFPSFb2yAgCugdOCp47MUi5VbU
+fYVRySF21R/vlZpLDO/OgtmrG2hamsenJF8TacjUxcd/KLWHQQUDXI8aYCstXSGu
+Y0jHruxMu2qBtaQQd/TmACFbn+b7BiRqC3mZJGscJApoyzD+KqzXA7wSUphR6Ci2
+GO+NlJdq2HtHBSIokYr+7Elxp25sqxYSqmdTwjmnuIYxiGc9bQpM5wVKLHndMQxI
+lEc9zAT7/yZwJHGiHy+S8HMr09xs2/oU1rMN1bKXly/hDvLTHmIpX2OcAieZS/ET
+zy2t7vL5F0B1LvqdpE59a4WcXvwIXV4Jf5X2KS2twaypI4y51FElXG5Z2tTEBudc
+hy7K2x0a4+nCrSbtuGGx6SpxlAl6yQBUVkzOIC7/jOHp7qV/mW4zqDHzbHZYmOdj
+XmosddPAfVRYvqhwFjLgA6fe2DesL4HZcLd43fNkZr+bHgAKfEI=
+=jodq
+-----END PGP SIGNATURE-----
